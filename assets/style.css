@@ -36,7 +36,7 @@ blockquote{border-left:3px solid var(--coral);margin:24px 0;padding:8px 20px;col
 @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:36px}.grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}nav a{margin-left:0;margin-right:12px;display:inline-block}.head-row{flex-wrap:wrap}}
 
 
-.hero-art img{width:100%;display:block;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-art img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
 .post-hero{margin:24px 0 0}.post-hero img{width:100%;height:auto;border-radius:14px;display:block}
 .card img,.card .thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;margin-bottom:14px}
 .poster-img{width:100%;height:auto;border-radius:12px;display:block;margin-bottom:14px}
